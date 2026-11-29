@@ -37,6 +37,18 @@
       <button class="btn ghost" data-testid="reset" type="button" @click="resetFilters">重置条件</button>
     </form>
 
+    <section v-if="meta.key === 'collection'" class="handover-entry" data-testid="handover-entry">
+      <div>
+        <strong>催收组交班</strong>
+        <p class="page-desc">
+          同合同的多期账期可成批生成接班簿，交给接班组核认交办日期与归属、认领欠款并提交催办。
+        </p>
+      </div>
+      <RouterLink class="btn primary" to="/collection-handover" data-testid="open-handover">
+        去催收交班台批量分派
+      </RouterLink>
+    </section>
+
     <table class="data-table">
       <thead>
         <tr>

@@ -84,3 +84,7 @@ body { margin: 0; background: #f6f8fb; color: #1f2937; }
 .cross-name { display: block; font-size: 13px; font-weight: 600; }
 .cross-value { font-size: 20px; color: var(--brand); }
 .cross-desc { display: block; color: var(--muted); font-size: 11px; margin-top: 2px; }
+/* 催收交班入口 */
+.handover-entry { display: flex; justify-content: space-between; align-items: center; gap: 16px; background: #eef6ff; border: 1px solid var(--brand); border-radius: 8px; padding: 10px 14px; margin-bottom: 12px; }
+.handover-entry strong { font-size: 14px; }
+.handover-entry .page-desc { margin-top: 2px; }
